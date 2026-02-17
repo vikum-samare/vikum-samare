@@ -12,7 +12,7 @@
 - 🔭 I'm currently working on **exciting projects**
 - 🌱 I'm constantly learning and exploring new technologies
 - 💬 Ask me about **software development, coding, and tech**
-- 📫 How to reach me: **vikum.samare@example.com**
+- 📫 How to reach me: Check my GitHub profile for contact options
 - ⚡ Fun fact: **I love solving complex problems with elegant solutions**
 
 ---

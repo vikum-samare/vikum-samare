@@ -12,7 +12,7 @@
 - 🔭 I'm currently working on **exciting projects**
 - 🌱 I'm constantly learning and exploring new technologies
 - 💬 Ask me about **software development, coding, and tech**
-- 📫 How to reach me: Check my GitHub profile for contact options
+- 📫 How to reach me: Connect with me on social media (links below)
 - ⚡ Fun fact: **I love solving complex problems with elegant solutions**
 
 ---
@@ -73,13 +73,13 @@
 ### 🤝 Connect with Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/vikum-samare" target="blank">
+  <a href="https://linkedin.com/in/vikum-samare" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vikum-samare" height="30" width="40" />
   </a>
-  <a href="https://twitter.com/vikum_samare" target="blank">
+  <a href="https://twitter.com/vikum_samare" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="vikum_samare" height="30" width="40" />
   </a>
-  <a href="https://github.com/vikum-samare" target="blank">
+  <a href="https://github.com/vikum-samare" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="vikum-samare" height="30" width="40" />
   </a>
 </p>

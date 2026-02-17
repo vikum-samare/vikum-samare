@@ -61,7 +61,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vikum-samare&theme=tokyonight" alt="vikum-samare" />
+  <img src="https://streak-stats.demolab.com/?user=vikum-samare&theme=tokyonight" alt="vikum-samare" />
 </p>
 
 <p align="center">

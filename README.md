@@ -1,19 +1,16 @@
-## 🙋🏻‍♂️ Hello, I'm Vikum
+### Hello, I'm Vikum 🤙
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=vikum-samare&label=Profile%20views&color=0e75b6&style=flat" alt="vikum-samare" />
-</p>
+Software engineer based in **Singapore**, currently at **PropertyGuru Group** working on marketplace products. I've been building across web, mobile, and backend for about 8 years — hospitality, food-tech, fintech and real-estate along the way.
 
-I'm a product-focused Software Engineer based in Singapore, currently working at PropertyGuru Group. I spend most of my time building systems that are meant to ship, scale, and actually move the needle, not just look good on paper.
+Most of my day-to-day is TypeScript, React Native, and NestJS. I like working on things that get used.
 
-By day, I work across the stack with a strong focus on mobile and frontend, mainly using TypeScript and React Native. I care deeply about outcomes, clean architecture, and making trade-offs that make sense in real products.  
-By night (and weekends 😄), this GitHub space becomes my playground. You'll find experiments, side projects, and ideas I explore purely out of curiosity and the joy of building.
+This GitHub is where I build outside of work — side projects, experiments, ideas I want to explore.
 
-🌏 Outside of work, I enjoy exploring new technologies and traveling. Both help me reset my thinking and see problems from fresh angles. Different places, different perspectives, same curiosity.
+🌏 I travel a lot. It keeps the thinking fresh.
 
 ---
 
-### 🛠️ Technologies & Tools
+### 🛠 Technologies & Tools
 
 <p align="left">
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
@@ -58,16 +55,15 @@ By night (and weekends 😄), this GitHub space becomes my playground. You'll fi
 
 ### 🧠 AI tools I vibe with
 
-- **Perplexity AI** – research and deep dives  
-- **Claude** – coding, rewrites, and thoughtful refinements  
-- **GitHub Copilot** – fast prototyping and staying in flow  
-- **ChatGPT** – brainstorming and connecting the dots  
+- **Perplexity AI** — research and deep dives
+- **Claude / Claude Code** — coding, rewrites, and thoughtful refinements
+- **GitHub Copilot** — fast prototyping and staying in flow
 
 ---
 
-### 🔗 Find me on
+### 🔨 Currently building
 
-- <a href="https://www.linkedin.com/in/vikum-samaranayake/" target="_blank">LinkedIn</a>
-- <a href="https://stackoverflow.com/users/14369686/vikum-samare" target="_blank">Stack Overflow</a>
+- [**vikum.dev**](https://vikum.dev) — personal portfolio *(in progress)*
+
 
 _Portfolio website coming soon ✨_
